@@ -70,6 +70,7 @@ If you have any questions regarding privacy while using the Application, or have
 
 
 プライバシーポリシー
+
 このプライバシー ポリシーは、H&K works (以下「サービス プロバイダー」といいます) が広告サポート サービスとして作成したモバイル デバイス用のタクシーの営収管理簡易アプリ (以下「アプリケーション」といいます) に適用されます。このサービスは「現状のまま」使用することを目的としています。
 
 
